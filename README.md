@@ -38,7 +38,6 @@ Computer Science student building across the stack — APIs, databases, deployme
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-1f6f4a?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-1f6f4a?style=flat-square&logo=flask&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1f6f4a?style=flat-square&logo=springboot&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-1f6f4a?style=flat-square&logo=fastapi&logoColor=white)
 
 **Databases**
