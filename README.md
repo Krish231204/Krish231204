@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=2E9EF7&center=true&vCenter=true&width=900&lines=Computer+Science+Student+%C2%B7+Software+Engineer;Python+%C2%B7+SQL+%C2%B7+APIs+%C2%B7+Databases+%C2%B7+AI;Currently+shipping%3A+Job+Scheduler+%26+Watches+on+AWS" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=2E9EF7&center=true&vCenter=true&width=900&lines=Computer+Science+Student+%C2%B7+Software+Engineer;Python+%C2%B7+SQL+%C2%B7+APIs+%C2%B7+Databases+%C2%B7+AI;Contributor+to+NiceGUI+and+Prefect" alt="Typing SVG" />
 
 </div>
 
@@ -14,13 +14,24 @@
 │  ROLE        Software Engineering Student                     │
 │  FOCUS       Full-Stack Development · APIs · AI Integration   │
 │  BASE        Delhi, India                                     │
-│  STATUS      Open to internships                              │
+│  STATUS      Open to work                                     │
 └──────────────────────────────────────────────────────────────┘
 ```
 
 ### `>` About
 
 Computer Science student building across the stack — APIs, databases, deployment, and AI-integrated features. Recent work: a distributed job scheduler live on AWS EC2 with a multi-tenant URL-monitoring app built on top of it, an AI chat assistant on the OpenAI API, and a background-removal service with its own auth and image pipeline.
+
+---
+
+### `>` Open Source
+
+I find and fix bugs in Python projects that other people use. Every fix comes with a test.
+
+| Project | Merged | Examples |
+|---|---|---|
+| **[NiceGUI](https://github.com/zauberzeug/nicegui)**, web interfaces in Python | [26 pull requests](https://github.com/zauberzeug/nicegui/pulls?q=is%3Apr+author%3AKrish231204+is%3Amerged), top 10 contributor by commits | User and tab storage stopped working after `app.storage.clear()` ([#6629](https://github.com/zauberzeug/nicegui/pull/6629)) · Refreshable methods ran for the wrong instance ([#6633](https://github.com/zauberzeug/nicegui/pull/6633)) · Bindings missed updates when a change handler deleted elements ([#6628](https://github.com/zauberzeug/nicegui/pull/6628)) |
+| **[Prefect](https://github.com/PrefectHQ/prefect)**, workflow orchestration | [9 pull requests](https://github.com/PrefectHQ/prefect/pulls?q=is%3Apr+author%3AKrish231204+is%3Amerged) | Client requests reached the wrong object if a name contained `#` or `?` ([#24733](https://github.com/PrefectHQ/prefect/pull/24733)) · The graph and schedule endpoints failed for dates without a timezone ([#24602](https://github.com/PrefectHQ/prefect/pull/24602)) |
 
 ---
 
